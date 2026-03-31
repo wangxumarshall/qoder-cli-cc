@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qoder": {
+      "command": "node",
+      "args": ["${plugin_dir}/dist/index.js"]
+    }
+  }
+}

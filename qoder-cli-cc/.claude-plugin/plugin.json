@@ -1,0 +1,7 @@
+{
+  "name": "qoder",
+  "description": "Invoke the Qoder CLI directly within Claude Code for code reviews or agentic task delegation.",
+  "version": "1.0.0",
+  "author": { "name": "Qoder Community" },
+  "repository": "https://github.com/QoderAI/qoder-plugin-cc"
+}

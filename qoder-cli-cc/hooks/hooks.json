@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": ".*review.*",
+        "hooks": [
+          { "type": "command", "command": "qodercli -p '/review'" }
+        ]
+      }
+    ]
+  }
+}
